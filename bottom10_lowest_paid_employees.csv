@@ -1,0 +1,11 @@
+EmployeeID,Name,Department,Experience_Years,Education_Level,Age,Gender,City,Monthly_Salary
+49,Employee_49,Finance,5,PhD,23,Female,Hyderabad,28420
+14,Employee_14,Finance,6,Bachelor,27,Male,Delhi,28436
+26,Employee_26,IT,14,Master,24,Male,Hyderabad,30600
+17,Employee_17,Marketing,18,Master,41,Female,Hyderabad,30895
+10,Employee_10,Operations,18,High School,28,Male,Mumbai,31893
+9,Employee_9,IT,4,Bachelor,53,Male,Hyderabad,42429
+39,Employee_39,HR,1,Master,24,Male,Mumbai,43589
+48,Employee_48,Operations,1,High School,40,Male,Chennai,43711
+18,Employee_18,Operations,12,PhD,51,Female,Chennai,44738
+8,Employee_8,IT,17,PhD,34,Female,Bangalore,44830
